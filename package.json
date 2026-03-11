@@ -1,0 +1,24 @@
+{
+  "name": "deliveroo-agent-asa-",
+  "version": "1.0.0",
+  "description": "Deliveroo projet for the course Autonomous software agent. Architecture BDI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thimasyer/Deliveroo-agent-ASA-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Thimasyer/Deliveroo-agent-ASA-/issues"
+  },
+  "homepage": "https://github.com/Thimasyer/Deliveroo-agent-ASA-#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
